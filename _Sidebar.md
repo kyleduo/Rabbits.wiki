@@ -6,7 +6,6 @@
 * [Start & Obtain](/kyleduo/Rabbits/wiki/Start-&-Obtain)
 * [Struct](/kyleduo/Rabbits/wiki/Struct)
 * [mappings.json](/kyleduo/Rabbits/wiki/mappings.json)
-* [RConfig](/kyleduo/Rabbits/wiki/RConfig)
 * [P & Router](/kyleduo/Rabbits/wiki/P-&-Router)
 * [Target](/kyleduo/Rabbits/wiki/Target)
 * [Update mappings](/kyleduo/Rabbits/wiki/Update-Mappings)
