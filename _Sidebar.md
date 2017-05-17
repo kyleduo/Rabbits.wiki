@@ -3,17 +3,17 @@
 	* [Hello Rabbits](/kyleduo/Rabbits/wiki/Hello-Rabbits)
 	* [Set-Up](/kyleduo/Rabbits/wiki/Set-Up)
 	* [Name Your Pages](/kyleduo/Rabbits/wiki/Name-Your-Pages)
-* Start & Obtain
-* Struct
-* mappings.json
-* RConfig
-* P & Router
-* Target
-* Update mappings
-* Arguments & Intent Flags 
-* Custom Navigator
-* Fallback
-* Interceptors 
-* Prepare for Fragments
-* SubModule
-* Variant Mappings
+* [Start & Obtain](/kyleduo/Rabbits/wiki/Start-&-Obtain)
+* [Struct](/kyleduo/Rabbits/wiki/Struct)
+* [mappings.json](/kyleduo/Rabbits/wiki/mappings.json)
+* [RConfig](/kyleduo/Rabbits/wiki/RConfig)
+* [P & Router](/kyleduo/Rabbits/wiki/P-&-Router)
+* [Target](/kyleduo/Rabbits/wiki/Target)
+* [Update mappings](/kyleduo/Rabbits/wiki/Update-Mappings)
+* [Arguments & Intent Flags](/kyleduo/Rabbits/wiki/Arguments-&-Intent-Flags)
+* [Custom Navigator](/kyleduo/Rabbits/wiki/Custom-Navigator)
+* [Fallback](/kyleduo/Rabbits/wiki/Fallback)
+* [Interceptors](/kyleduo/Rabbits/wiki/Interceptors)
+* [Prepare for Fragments](/kyleduo/Rabbits/wiki/Prepare-for-Fragments)
+* [SubModule](/kyleduo/Rabbits/wiki/SubModule)
+* [Variant Mappings](/kyleduo/Rabbits/wiki/Variant-Mappings)
