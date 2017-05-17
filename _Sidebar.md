@@ -1,8 +1,8 @@
-* [Home](/)
-* [Get Started](/Get-Started)
-	* Hello Rabbits
-	* Set-Up
-	* Name Your Pages
+* [Home](/kyleduo/Rabbits/wiki/)
+* [Get Started](/kyleduo/Rabbits/wiki/Get-Started)
+	* [Hello Rabbits](/kyleduo/Rabbits/wiki/Hello-Rabbits)
+	* [Set-Up](/kyleduo/Rabbits/wiki/Set-Up)
+	* [Name Your Pages](/kyleduo/Rabbits/wiki/Name-Your-Pages)
 * Start & Obtain
 * Struct
 * mappings.json
