@@ -1,0 +1,1 @@
+If you want to use different mappings.json in different variant. Just use **@Module** annotation and add `srcPath` property with different variant src path. As well, check out the demo project.
