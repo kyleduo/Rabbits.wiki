@@ -4,6 +4,7 @@ Here is the example from Demo project:
 
 ```json
 {
+  "version": 1,
   "allowed_hosts": [
     "allowed.kyleduo.com"
   ],
