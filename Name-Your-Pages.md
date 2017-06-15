@@ -23,5 +23,7 @@ public class TestFragment extends BaseFragment {
 }
 ```
 > This Fragment names **TEST_F** and it should be in the specific Activity named **COMMON**. When start **COMMON** Activity, an extra (optional) with “index” as key and integer 1 as value was also transferred to it.
+> 
+> If you need a parent Activity from a sub module, you need write like this `parent = "sub1.COMMON"`. `sub1` is the name of the sub module
 
 All annotations was processed in compile phase so you don’t need worry about the runtime parse.
