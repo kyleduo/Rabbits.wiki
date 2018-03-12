@@ -3,8 +3,8 @@ When Rabbits can not find a page that matches the given url, a fallback is neces
 registerFallbackNavigator(new Navigator() {
   @Override
   public RabbitResult perform(Action action) {
-		//
-	}
+    //
+  }
 });
 ```
 
