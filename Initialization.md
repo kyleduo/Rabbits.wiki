@@ -21,4 +21,4 @@ Rabbit is a basic class of Rabbits. Both initialization and navigation start fro
 - **registerFallbackNavigator(Navigator)** register fallback navigator. If Rabbits can’t find a target matching the url, this navigator will be invoked.
 - **get()** return the singleton instance of Rabbit. Only call this method after initialization.
 
-These is all the methods you need to know about the initialization.
+These are all the methods you need to know about the initialization.
