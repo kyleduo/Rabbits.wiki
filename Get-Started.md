@@ -15,7 +15,7 @@ dependencies {
 ```java
 Rabbit.init(RabbitConfig.get()
                     .schemes("demo")
-                    .domains("rabbits.kyleduo.com",)
+                    .domains("rabbits.kyleduo.com")
                     .debug(true));
 ```
 If you need add interceptors, handle Fragment navigation or handle navigation fallbacks, you can call `addInterceptor(Interceptor)`, `registerNavigator(int, Navigator)` and `registerFallbackNavigator(Navigator)` following.
