@@ -19,6 +19,7 @@ Rabbit.init(RabbitConfig.get()
                     .debug(true));
 ```
 If you need add interceptors, handle Fragment navigation or handle navigation fallbacks, you can call `addInterceptor(Interceptor)`, `registerNavigator(int, Navigator)` and `registerFallbackNavigator(Navigator)` following.
+
 3. Annotate an Activity with url path.
 ```java
 @Page("/test")
